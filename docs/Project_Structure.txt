@@ -1,0 +1,86 @@
+TICKETING_COUNTER_SYSTEM
+│
+├── .venv
+│
+├── app
+│   │
+│   ├── main.py
+│   │
+│   ├── api
+│   │   ├── router.py
+│   │   └── routes
+│   │       ├── auth.py
+│   │       ├── sales.py
+│   │       ├── tickets.py
+│   │       ├── reports.py
+│   │       └── users.py
+│   │
+│   ├── core
+│   │   ├── config.py
+│   │   ├── database.py
+│   │   ├── startup.py
+│   │   └── security.py
+│   │
+│   ├── models
+│   │   ├── sale.py
+│   │   ├── ticket_type.py
+│   │   ├── user.py
+│   │   └── role.py
+│   │
+│   ├── schemas
+│   │   ├── sale_schema.py
+│   │   ├── ticket_schema.py
+│   │   └── user_schema.py
+│   │
+│   ├── repositories
+│   │   ├── sale_repository.py
+│   │   ├── ticket_repository.py
+│   │   └── user_repository.py
+│   │
+│   ├── services
+│   │   ├── sale_service.py
+│   │   ├── ticket_service.py
+│   │   ├── report_service.py
+│   │   ├── user_service.py
+│   │   └── printer_service.py
+│   │
+│   ├── middleware
+│   │   ├── logging.py
+│   │   └── exception_handler.py
+│   │
+│   ├── utils
+│   │   ├── printer.py
+│   │   ├── validators.py
+│   │   ├── helpers.py
+│   │   └── constants.py
+│   │
+│   ├── static
+│   └── templates
+│
+├── docs
+│
+├── tests
+│
+├── requirements.txt
+├── .gitignore
+├── README.md
+└── run.py
+
+
+
+app
+│
+├── api
+├── core
+├── database
+├── models
+├── repositories
+├── services
+├── schemas
+├── templates
+├── static
+├── utils
+├── middleware
+└── main.py
+
+Repositories ONLY perform SQL.

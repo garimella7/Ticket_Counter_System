@@ -1,0 +1,30 @@
+COMMAND TERMINAL
+
+C:\Users\Ravi>python --version
+Python 3.11.4
+C:\Users\Ravi>pip --version
+pip 24.0 from C:\Users\Ravi\AppData\Local\Programs\Python\Python311\Lib\site-packages\pip (python 3.11)
+C:\Users\Ravi>cd
+C:\Users\Ravi
+C:\Users\Ravi>mkdir "C:\RAVI\DA_PROJECTS\PYTHON PROJECTS\Ticketing_Counter_System"
+A subdirectory or file C:\RAVI\DA_PROJECTS\PYTHON PROJECTS\Ticketing_Counter_System already exists.
+C:\Users\Ravi>cd "C:\RAVI\DA_PROJECTS\PYTHON PROJECTS\Ticketing_Counter_System"
+C:\RAVI\DA_PROJECTS\PYTHON PROJECTS\Ticketing_Counter_System>pwd
+'pwd' is not recognized as an internal or external command,
+operable program or batch file.
+C:\RAVI\DA_PROJECTS\PYTHON PROJECTS\Ticketing_Counter_System>python -m venv my_ticketing_env
+C:\RAVI\DA_PROJECTS\PYTHON PROJECTS\Ticketing_Counter_System>my_ticketing_env\Scripts\activate
+(my_ticketing_env) C:\RAVI\DA_PROJECTS\PYTHON PROJECTS\Ticketing_Counter_System>pip install -r requirements.txt
+
+
+
+python -m venv my_ticketing_env
+my_ticketing_env\Scripts\activate
+pip install -r requirements.txt
+
+pip install sqlalchemy psycopg2-binary alembic python-dotenv pyodbc
+pip install pydantic-settings
+
+pip freeze > requirements.txt
+
+uvicorn app.main:app --reload

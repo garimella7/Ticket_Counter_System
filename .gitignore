@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+my_ticketing_env/
+venv/
+.env/
+
+# VS Code
+.vscode/
+
+# Environment Variables
+.env
+
+# Database files
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Python cache
+.pytest_cache/
+
+# OS Files
+Thumbs.db
+.DS_Store
