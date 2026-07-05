@@ -1,5 +1,5 @@
 from pydantic_settings import BaseSettings, SettingsConfigDict
-
+from datetime import timedelta
 
 class Settings(BaseSettings):
     # Application
@@ -13,6 +13,11 @@ class Settings(BaseSettings):
     DB_DRIVER: str
     DB_TRUSTED_CONNECTION: str
 
+    # JWT
+    SECRET_KEY: str
+    ALGORITHM: str
+    ACCESS_TOKEN_EXPIRE_MINUTES: int
+
     model_config = SettingsConfigDict(
         env_file=".env",
         extra="ignore"
@@ -20,3 +25,9 @@ class Settings(BaseSettings):
 
 
 settings = Settings()
+
+ACCESS_TOKEN_EXPIRE_MINUTES = 60
+
+ACCESS_TOKEN_EXPIRE_DELTA = timedelta(
+    minutes=settings.ACCESS_TOKEN_EXPIRE_MINUTES
+)

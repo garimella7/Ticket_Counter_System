@@ -17,6 +17,7 @@ C:\RAVI\DA_PROJECTS\PYTHON PROJECTS\Ticketing_Counter_System>my_ticketing_env\Sc
 (my_ticketing_env) C:\RAVI\DA_PROJECTS\PYTHON PROJECTS\Ticketing_Counter_System>pip install -r requirements.txt
 
 
+cd "C:\RAVI\DA_PROJECTS\PYTHON PROJECTS\Ticketing_Counter_System"
 
 python -m venv my_ticketing_env
 my_ticketing_env\Scripts\activate

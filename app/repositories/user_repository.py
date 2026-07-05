@@ -1,4 +1,5 @@
 from sqlalchemy.orm import Session
+from app.core.security import hash_password
 
 from app.models.user import User
 from app.schemas.user import UserCreate
@@ -14,7 +15,7 @@ class UserRepository:
         db_user = User(
             role_id=user.role_id,
             username=user.username,
-            password_hash=user.password,   # Temporary
+            password_hash=hash_password(user.password),
             first_name=user.first_name,
             last_name=user.last_name,
             email=user.email,
